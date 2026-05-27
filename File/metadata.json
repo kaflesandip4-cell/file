@@ -1,0 +1,8 @@
+{
+  "name": "Educational Learning Platform",
+  "description": "An interactive educational platform designed for students and teachers with note-sharing, online quizzes, homework system, progress dashboards, community discussions, and AI study recommendation systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
